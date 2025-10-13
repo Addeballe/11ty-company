@@ -1,36 +1,78 @@
+/*-------------------------- BASICS ---------------------------------*/
+
+@font-face {
+    font-family: RobotoMono;
+    src: url(/img/RobotoMono-VariableFont_wght.ttf);
+}
+
 body {
     margin: 0;
-}
-
-nav {
+    font-family: RobotoMono;
     background-color: black;
-    opacity: 0.8;
-    height: 60px;
-    padding: 0;
-}
-
-ul {
-    display: flex;
-    justify-content: space-evenly;
-    align-items: stretch;
-    margin: 0;
-    padding: 0;
-    height: 60px;
-    list-style: none;
-}
-
-ul li {
-    flex: 1;
-    height: 100%;
-}
-
-ul li a,
-ul li a:visited {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    height: 100%;
+    background-size: cover;
     color: white;
-    text-decoration: none;
 }
 
+h1 {
+    font-size: 250%;
+}
+
+.nav-list {
+    display: flex;
+    justify-content: space-around;
+}
+
+li,
+li :visited,
+li a {
+    list-style: none;
+    text-decoration: none;
+    color: white;
+}
+
+/*-------------------------- BASICS ---------------------------------*/
+
+.frontpage {
+    color: white;
+    display: grid;
+    grid-template-areas: "hero";
+    
+}
+
+.frontpage > * {
+    grid-area: hero;
+}
+
+.frontpage img {
+    width: 100%;
+    place-items: center;
+    filter: brightness(80%);
+}
+
+.fp-content {
+    padding: 5rem;
+    margin-top: 5vh;
+    filter: brightness(100%);
+}
+
+.fp-content p {
+    max-width: 55%;
+}
+
+
+.container {
+    background-color: rgb(14, 13, 13);
+}
+
+.story-head {
+    display: flex;
+    justify-content: center;
+}
+
+.story-head img {
+    width: 70%;
+    border-radius: 25px;
+    filter: brightness(80%);
+    position: relative;
+    bottom: 3rem;
+}
